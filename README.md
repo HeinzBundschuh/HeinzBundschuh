@@ -1,8 +1,8 @@
 # Heinz Bundschuh
 
-Hobby developer from Oberwart, Austria. I build small, practical tools for everyday use – mostly add-ons for Thunderbird, plugins for Zim and programs that run in the browser. They are free and open source, and wherever possible they work offline and keep your data on your own computer.
+Hobby developer from Oberwart, Austria. I build small, practical tools for everyday use – mostly add-ons for Thunderbird, plugins for Zim, extensions for LibreOffice and programs that run in the browser. They are free and open source, and wherever possible they work offline and keep your data on your own computer.
 
-Hobby-Entwickler aus Oberwart, Österreich. Ich baue kleine, praktische Werkzeuge für den Alltag – vor allem Add-ons für Thunderbird, Plugins für Zim und Programme, die im Browser laufen. Sie sind frei und quelloffen und arbeiten, wo immer es geht, offline und lassen deine Daten auf deinem eigenen Rechner.
+Hobby-Entwickler aus Oberwart, Österreich. Ich baue kleine, praktische Werkzeuge für den Alltag – vor allem Add-ons für Thunderbird, Plugins für Zim, Erweiterungen für LibreOffice und Programme, die im Browser laufen. Sie sind frei und quelloffen und arbeiten, wo immer es geht, offline und lassen deine Daten auf deinem eigenen Rechner.
 
 ## Calendar and appointments in the browser · Kalender und Termine im Browser
 
@@ -36,6 +36,12 @@ Plugins für [Zim Desktop Wiki](https://zim-wiki.org), das Desktop-Wiki, das dei
 | Plugin | What it does · Was es macht |
 |---|---|
 | **[Live Search](https://github.com/HeinzBundschuh/zim-plugin-livesearch)** 🆕<br>Live-Suche | Searches the whole notebook while you type and shows text snippets with the search terms highlighted for every page found; a click opens the page with all matches highlighted. Same query syntax as Zim's own search, adjustable window transparency, in German and English, for Zim 0.77 or newer.<br>Durchsucht das ganze Notizbuch schon beim Eintippen und zeigt zu jeder gefundenen Seite Textausschnitte mit den markierten Suchbegriffen; ein Klick öffnet die Seite mit allen Treffern markiert. Gleiche Suchausdrücke wie Zims eigene Suche, einstellbare Transparenz des Fensters, auf Deutsch und Englisch, für Zim 0.77 oder neuer. |
+
+## LibreOffice extensions · LibreOffice-Erweiterungen
+
+| Extension | What it does · Was es macht |
+|---|---|
+| **[Eingabehilfen](https://github.com/HeinzBundschuh/libreoffice-eingabehilfen)** 🆕<br>Input Helpers for Calc | Makes typing data into Calc faster, in every spreadsheet: words moved inside a cell get their spaces right (`9 Am Graben` → `Am Graben 9`), swap two entries via the context menu, a selection list with all entries of the sheet, and input areas with capital first letters for names and places (`von der leyen` → `von der Leyen`, `McDonald` stays).<br>Beschleunigt die Dateneingabe in Calc, in jeder Tabelle: in einer Zelle verschobene Wörter bekommen die richtigen Leerzeichen (`9 Am Graben` → `Am Graben 9`), zwei Eingaben über das Kontextmenü vertauschen, eine Auswahlliste mit allen Einträgen des Blatts und Eingabebereiche mit großen Anfangsbuchstaben für Namen und Orte (`von der leyen` → `von der Leyen`, `McDonald` bleibt). |
 
 All projects are free and open source. Bug reports and ideas are welcome in the *Issues* of each project.
 
